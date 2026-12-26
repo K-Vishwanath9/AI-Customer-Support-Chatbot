@@ -1,0 +1,8 @@
+streamlit
+langchain
+chromadb
+pypdf
+google-generativeai
+langchain-community
+langchain-google-genai
+python-dotenv
